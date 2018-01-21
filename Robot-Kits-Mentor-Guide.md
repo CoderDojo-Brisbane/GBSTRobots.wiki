@@ -50,6 +50,18 @@ On the underside of the Pi, locate the SDCard slot. Remove the microSD card from
 
 ![](https://i.imgur.com/ate4BXlm.jpg) ![](https://i.imgur.com/yiRtd2ym.jpg)
 
+Leaving the power disconnected, hook up the HDMI cable to a screen or projector, and the mouse and keyboard to the USB ports.
+
+![](https://i.imgur.com/9L0PKSUm.jpg)
+
+Configure the power adapter with the Australian plug pins and plug it into a wall socket.
+
+![](https://i.imgur.com/XCyfkWAm.jpg)
+
+Being careful not to touch any metal contacts, plug in the microUSB power to the Pi. Red and green LEDs should light as the Pi boots into the Raspbian OS.
+
+![](https://i.imgur.com/vpoNI0lm.jpg) ![](https://i.imgur.com/vklkJrAm.jpg)
+
 TODO
 
 # MBot Setup
