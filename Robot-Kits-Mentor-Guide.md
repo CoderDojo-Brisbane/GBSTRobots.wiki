@@ -65,10 +65,15 @@ Being careful not to touch any metal contacts, plug in the microUSB power to the
 # Basic Raspberry Pi Configuration
 
 * Configure the WiFi by clicking on the WiFi symbol in the application bar.
+
 * ensure the keyboard layout matches the USB keyboard:
+
 ** Preferences > Raspberry Pi Configuration > Localisation > Set Keyboard > Australia - English (Australian)
+
 * Update the Raspbian OS by opening Terminal and issuing the following commands (internet access required):
+
 ** `sudo apt-get update`
+
 ** `sudo apt-get upgrade`
 
 TODO
