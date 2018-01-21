@@ -46,6 +46,10 @@ Unpack the Raspberry Pi and install it in the (optional) case. It's static sensi
 
 ![](https://i.imgur.com/dSNoJ3hm.jpg)
 
+On the underside of the Pi, locate the SDCard slot. Remove the microSD card from the full-size SDCard and push it fully into the slot, with the metal contacts on the board side.
+
+![](https://i.imgur.com/ate4BXlm.jpg) ![](https://i.imgur.com/yiRtd2ym.jpg)
+
 TODO
 
 # MBot Setup
