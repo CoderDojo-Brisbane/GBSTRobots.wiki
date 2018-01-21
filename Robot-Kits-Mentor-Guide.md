@@ -29,6 +29,7 @@ USB Keyboard
 ![](https://i.imgur.com/npJLjp9m.jpg)
 
 USB Mouse
+
 ![](https://i.imgur.com/XhZvPULm.jpg)
 
 HDMI Cable
