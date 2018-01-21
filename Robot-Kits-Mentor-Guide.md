@@ -70,7 +70,7 @@ Being careful not to touch any metal contacts, plug in the microUSB power to the
 
     Preferences > Raspberry Pi Configuration > Localisation > Set Keyboard > Australia - English (Australian)
 
-* Update the Raspbian OS by opening Terminal and issuing the following commands (internet access required):
+* Update the Raspbian OS by opening Terminal and issuing the following commands (internet access required). This can take a while (20 min on ADSL) depending on internet speed:
 
     `sudo apt-get update`
 
