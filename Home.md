@@ -1,3 +1,3 @@
 Welcome to the GBSTRobots wiki!
 
-Setup Guide
+Mentors, look [here](https://github.com/CoderDojo-Brisbane/GBSTRobots/wiki/Robot-Kits-Mentor-Guide) for the Robot Kit Setup Guide.
