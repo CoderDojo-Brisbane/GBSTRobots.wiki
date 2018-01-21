@@ -62,6 +62,10 @@ Being careful not to touch any metal contacts, plug in the microUSB power to the
 
 ![](https://i.imgur.com/vpoNI0lm.jpg) ![](https://i.imgur.com/vklkJrAm.jpg)
 
+Once the Desktop loads, your Pi is ready to use.
+
+![](https://i.imgur.com/JoaP3nhm.png)
+
 # Basic Raspberry Pi Configuration
 
 * Configure the WiFi by clicking on the WiFi symbol in the application bar.
@@ -70,13 +74,15 @@ Being careful not to touch any metal contacts, plug in the microUSB power to the
 
     Preferences > Raspberry Pi Configuration > Localisation > Set Keyboard > Australia - English (Australian)
 
+* You can change the timezone to Australia > Brisbane as well in the Localisation area.
+
 * Update the Raspbian OS by opening Terminal and issuing the following commands (internet access required). This can take a while (20 min on ADSL) depending on internet speed:
 
     `sudo apt-get update`
 
     `sudo apt-get upgrade`
 
-TODO
+The Raspberry Pi comes preconfigured with a number of programming tools including Scratch 2. Like any computer, it prefers to be shut down properly before power is removed, so please take care of it!
 
 # MBot Setup
 
