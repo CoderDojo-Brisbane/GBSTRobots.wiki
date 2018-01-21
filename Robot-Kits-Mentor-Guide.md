@@ -42,6 +42,10 @@ TODO Image
 
 # Raspberry Pi Setup
 
+Unpack the Raspberry Pi and install it in the (optional) case. It's static sensitive, so try not to touch exposed metal contacts - hold it by the edge of the board and rest it on the paper bag it came in.
+
+![](https://i.imgur.com/dSNoJ3hm.jpg)
+
 TODO
 
 # MBot Setup
