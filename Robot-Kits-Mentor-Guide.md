@@ -44,6 +44,10 @@ TODO Image
 
 TODO image
 
+(optional) Coin cell battery (for IR remote)
+
+TODO image
+
 # Raspberry Pi Setup
 
 Unpack the Raspberry Pi and install it in the (optional) case. It's static sensitive, so try not to touch exposed metal contacts - hold it by the edge of the board and rest it on the paper bag it came in.
@@ -88,22 +92,33 @@ Once the Desktop loads, your Pi is ready to use.
 
     `sudo apt-get dist-upgrade`
 
-The Raspberry Pi comes preconfigured with a number of programming tools including Scratch 2. Like any computer, it prefers to be shut down properly before power is removed, so please take care of it!
+The Raspberry Pi comes preconfigured with a number of programming tools including Scratch 2. Like any computer, it prefers to be shut down properly before power is removed, so please take care of it and take care not to touch any exposed contacts especially while it is powered. As a 5 volt device it's very unlikely to injure anyone, but shorting it may irreversibly damage it.
 
 # MBot Setup
 
-The MBot software natively supports PC, Mac, ChromeOS and Debian/Ubuntu Linux. It's available for download here: http://www.mblock.cc/software/mblock/mblock3/ .  
+The MBot software natively supports PC, Mac, ChromeOS and Debian/Ubuntu Linux. It's available for download here: http://www.mblock.cc/software/mblock/mblock3/ .  We suggest that you install it on a mentor PC or Mac with Bluetooth capability.
 
-Follow the guides on the MBot website and on the manual supplied with the MBot to build and configure it. The MBot kit is supplied with all the tools you need to assemble it.
+Follow the guides on the MBot website and on the manual supplied with the MBot kit to build and configure it. The MBot kit is supplied with all the tools you need to assemble it.
 
 The simplest way to test the MBot is to place it on a flat surface, turn it on and press the button on the front of the electronics case once. This will take it from the default IR controller mode to obstacle avoidance mode. Make sure nobody treads on it!
 
-There are apps for Android and iOS which can be used to control the MBot.
+There are apps for Android and iOS which can be used to control the MBot, and it can be programmed via Bluetooth or USB connection in the MBot software.
 
 # MBot on Raspberry Pi
 
-It is possible, though somewhat experimental, to get the MBot software working on Raspberry Pi as follows:
+It is possible, though somewhat experimental, to get the MBot software working on Raspberry Pi by following the instructions listed here: https://codingkids.nl/raspberrypi-mbot-connect.html (translate to English in Chrome browser).
 
-Follow the instructions listed here: https://codingkids.nl/raspberrypi-mbot-connect.html (translate to English in Chrome browser)
+Note that we did not have success getting this to work.
 
-# Using the MBot
+# Suggestions for using the MBot
+
+* mBlock have produced a detailed PDF introduction guide [here](http://www.mblock.cc/edu/mblock-kids-maker-rocks-with-the-robots/)
+* Demonstrate simple coding by blinking the MBot's onboard LEDs
+* Have the MBot drive in specific shapes e.g. square, circle, letters. Ask the ninjas how they would achieve effects like changing the size of the shapes
+* Build a line-following track using black gaffer tape
+* Get the ninjas to bring in (clean) empty milk bottles to build an obstacle course. Outline the course in black gaffer tape. Code the MBot so it stays inside the course, while avoiding the obstacles. Have the MBot respond to obstacles with a sound
+* Have the ninjas build a 2-player Scratch game that uses the MBot
+
+# Suggestions for using the Raspberry Pi
+
+TODO
