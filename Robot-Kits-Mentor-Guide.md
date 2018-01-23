@@ -40,6 +40,10 @@ HDMI Cable
 
 TODO Image
 
+(optional) 4 x AA Batteries
+
+TODO image
+
 # Raspberry Pi Setup
 
 Unpack the Raspberry Pi and install it in the (optional) case. It's static sensitive, so try not to touch exposed metal contacts - hold it by the edge of the board and rest it on the paper bag it came in.
@@ -82,10 +86,24 @@ Once the Desktop loads, your Pi is ready to use.
 
     `sudo apt-get upgrade`
 
+    `sudo apt-get dist-upgrade`
+
 The Raspberry Pi comes preconfigured with a number of programming tools including Scratch 2. Like any computer, it prefers to be shut down properly before power is removed, so please take care of it!
 
 # MBot Setup
 
-TODO
+The MBot software natively supports PC, Mac, ChromeOS and Debian/Ubuntu Linux. It's available for download here: http://www.mblock.cc/software/mblock/mblock3/ .  
+
+Follow the guides on the MBot website and on the manual supplied with the MBot to build and configure it. The MBot kit is supplied with all the tools you need to assemble it.
+
+The simplest way to test the MBot is to place it on a flat surface, turn it on and press the button on the front of the electronics case once. This will take it from the default IR controller mode to obstacle avoidance mode. Make sure nobody treads on it!
+
+There are apps for Android and iOS which can be used to control the MBot.
+
+# MBot on Raspberry Pi
+
+It is possible, though somewhat experimental, to get the MBot software working on Raspberry Pi as follows:
+
+Follow the instructions listed here: https://codingkids.nl/raspberrypi-mbot-connect.html (translate to English in Chrome browser)
 
 # Using the MBot
