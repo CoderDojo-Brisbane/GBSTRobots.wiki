@@ -100,7 +100,11 @@ The MBot software natively supports PC, Mac, ChromeOS and Debian/Ubuntu Linux (n
 
 The software is available for download here: http://www.mblock.cc/software/mblock/mblock3/ .  We suggest that you install it on a mentor PC or Mac with Bluetooth capability.
 
-Follow the guides on the MBot website and on the manual supplied with the MBot kit to build and configure it. The MBot kit is supplied with all the tools you need to assemble it.
+Follow the guides on the MBot website and on the manual supplied with the MBot kit to build and configure it. The MBot kit is supplied with all the tools you need to assemble it. Cautions:
+
+* Be careful not to apply downward pressure on the MBot. The frame is very strong but the wheel axles are not.
+* Don't over-tighten the self-tapping screws mounting the wheels, or they will strip the plastic axles.
+* Be careful not to let the MBot drive off tables!
 
 The simplest way to test the MBot is to place it on a flat surface, turn it on and press the button on the front of the electronics case once. This will take it from the default IR controller mode to obstacle avoidance mode. Make sure nobody treads on it!
 
@@ -114,6 +118,7 @@ Note that we did not have success getting this to work.
 
 # Suggestions for using the MBot
 
+* Get the ninjas to name it, and 
 * mBlock have produced a detailed PDF introduction guide [here](http://www.mblock.cc/edu/mblock-kids-maker-rocks-with-the-robots/)
 * Demonstrate simple coding by blinking the MBot's onboard LEDs
 * Have the MBot drive in specific shapes e.g. square, circle, letters. Ask the ninjas how they would achieve effects like changing the size of the shapes
