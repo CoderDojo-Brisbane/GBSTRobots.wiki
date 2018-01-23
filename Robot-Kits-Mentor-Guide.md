@@ -118,8 +118,9 @@ Note that we did not have success getting this to work.
 
 # Suggestions for using the MBot
 
-* Get the ninjas to name it, and 
+* Get the ninjas to name it, and build some Scratch stories about it using the art assets [here](http://www.mblock.cc/materialcat/image/) 
 * mBlock have produced a detailed PDF introduction guide [here](http://www.mblock.cc/edu/mblock-kids-maker-rocks-with-the-robots/)
+* There are detailed example exercises [here](http://www.mblock.cc/example/introduction/).
 * Demonstrate simple coding by blinking the MBot's onboard LEDs
 * Have the MBot drive in specific shapes e.g. square, circle, letters. Ask the ninjas how they would achieve effects like changing the size of the shapes
 * Build a line-following track using black gaffer tape
