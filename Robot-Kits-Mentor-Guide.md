@@ -96,7 +96,9 @@ The Raspberry Pi comes preconfigured with a number of programming tools includin
 
 # MBot Setup
 
-The MBot software natively supports PC, Mac, ChromeOS and Debian/Ubuntu Linux. It's available for download here: http://www.mblock.cc/software/mblock/mblock3/ .  We suggest that you install it on a mentor PC or Mac with Bluetooth capability.
+The MBot software natively supports PC, Mac, ChromeOS and Debian/Ubuntu Linux (note that although Raspberry Pi runs Linux, the software isn't built for the Pi's ARM processor). 
+
+The software is available for download here: http://www.mblock.cc/software/mblock/mblock3/ .  We suggest that you install it on a mentor PC or Mac with Bluetooth capability.
 
 Follow the guides on the MBot website and on the manual supplied with the MBot kit to build and configure it. The MBot kit is supplied with all the tools you need to assemble it.
 
