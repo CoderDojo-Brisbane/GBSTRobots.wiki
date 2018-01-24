@@ -44,7 +44,7 @@ TODO Image
 
 TODO image
 
-(optional) Coin cell battery (for IR remote)
+(optional) CR2025 Coin cell battery (for IR remote)
 
 TODO image
 
