@@ -129,4 +129,7 @@ Note that we did not have success getting this to work.
 
 # Suggestions for using the Raspberry Pi
 
-TODO
+* Use it as the "classroom computer" attached to the library projector to demonstrate Scratch and Python
+* Connect to the [Adafruit.IO](https://io.adafruit.com/) API with Python to show how to publish information to the web with REST and MQTT
+* Use it as the host for an [Arduino](https://www.arduino.cc/). It will run the Arduino programming software well.
+* Hook up [commonly available sensors](https://www.jaycar.com.au/37-in-1-sensor-kit-for-arduino/p/XC4288)/LEDs to show how to detect and analyse data from its environment, provide feedback and log data to the web. Note that the Pi uses 3.3v logic whereas Arduino uses 5v. Sensors or circuits built for one may not work on the other. 
